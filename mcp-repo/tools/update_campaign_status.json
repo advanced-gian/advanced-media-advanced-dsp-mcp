@@ -1,0 +1,20 @@
+{
+  "name": "update_campaign_status",
+  "description": "Update the status of an existing campaign.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "campaign_id": {
+        "type": "string",
+        "description": "The campaign ID"
+      },
+      "status": {
+        "type": "string",
+        "description": "New status",
+        "enum": ["active", "paused", "draft", "completed"]
+      }
+    },
+    "required": ["campaign_id", "status"]
+  },
+  "requiredScopes": ["campaigns:write"]
+}

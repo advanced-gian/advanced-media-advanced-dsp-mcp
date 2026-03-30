@@ -1,0 +1,23 @@
+{
+  "name": "get_campaign_performance",
+  "description": "Get performance metrics for a specific campaign including impressions, clicks, CTR, spend, and CPM.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "campaign_id": {
+        "type": "string",
+        "description": "The campaign ID"
+      },
+      "start_date": {
+        "type": "string",
+        "description": "Start date (YYYY-MM-DD)"
+      },
+      "end_date": {
+        "type": "string",
+        "description": "End date (YYYY-MM-DD)"
+      }
+    },
+    "required": ["campaign_id"]
+  },
+  "requiredScopes": ["campaigns:read"]
+}

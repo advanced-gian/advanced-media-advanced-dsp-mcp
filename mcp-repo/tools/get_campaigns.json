@@ -1,0 +1,15 @@
+{
+  "name": "get_campaigns",
+  "description": "Get all campaigns for your Ad-Vanced account. Optionally filter by status.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "status": {
+        "type": "string",
+        "description": "Filter by campaign status (active, paused, draft, completed)",
+        "enum": ["active", "paused", "draft", "completed"]
+      }
+    }
+  },
+  "requiredScopes": ["campaigns:read"]
+}

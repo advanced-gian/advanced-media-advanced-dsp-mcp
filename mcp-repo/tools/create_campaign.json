@@ -1,0 +1,27 @@
+{
+  "name": "create_campaign",
+  "description": "Create a new campaign as a draft in Ad-Vanced.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "description": "Campaign name"
+      },
+      "budget_total": {
+        "type": "number",
+        "description": "Total budget in USD"
+      },
+      "start_date": {
+        "type": "string",
+        "description": "Start date (YYYY-MM-DD)"
+      },
+      "end_date": {
+        "type": "string",
+        "description": "End date (YYYY-MM-DD)"
+      }
+    },
+    "required": ["name", "budget_total", "start_date", "end_date"]
+  },
+  "requiredScopes": ["campaigns:write"]
+}

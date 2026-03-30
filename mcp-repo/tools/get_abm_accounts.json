@@ -1,0 +1,14 @@
+{
+  "name": "get_abm_accounts",
+  "description": "Get your ABM (Account-Based Marketing) target account list with engagement scores.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "priority": {
+        "type": "string",
+        "description": "Filter by priority level"
+      }
+    }
+  },
+  "requiredScopes": ["abm:read"]
+}

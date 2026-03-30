@@ -1,0 +1,9 @@
+{
+  "name": "get_audiences",
+  "description": "Get all audience segments for your account.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {}
+  },
+  "requiredScopes": ["audiences:read"]
+}

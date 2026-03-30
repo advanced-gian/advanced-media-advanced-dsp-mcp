@@ -1,0 +1,9 @@
+{
+  "name": "get_account_overview",
+  "description": "Get an overview of your Ad-Vanced account including active campaigns, spend, and top performers.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {}
+  },
+  "requiredScopes": ["account:read"]
+}
